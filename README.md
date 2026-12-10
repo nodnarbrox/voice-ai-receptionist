@@ -2,7 +2,7 @@
 
 A browser + phone voice agent that answers in real time: **speech-to-text → streaming LLM → natural voice out**, low-latency, with caller memory and industry personas.
 
-> **The problem it solves:** local businesses miss calls and lose leads. This answers every call, captures the lead, and can quote/book — without the per-minute pricing of a SaaS receptionist.
+> **The problem it solves:** local businesses miss calls and lose leads. The system is designed to answer calls, capture lead details, and support quoting or booking workflows.
 
 ## Pipeline
 ```
@@ -32,4 +32,4 @@ Cloudflare Pages · Python WebSocket server · Deepgram (STT) · ElevenLabs (TTS
 - **PCM16 @ 16kHz via AudioWorklet** — raw audio pipeline in the browser, not a black-box widget.
 - **Fallback chain** across models so a single provider blip doesn't drop the call.
 
-*Companion: a self-hosted Asterisk missed-call → AI text-back system (see the writeup in the article/ folder).*
+*This repository documents the architecture and workflow.*
